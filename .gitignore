@@ -1,0 +1,40 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Frontend (Vite / React / pnpm)
+web/node_modules/
+web/dist/
+web/*.tsbuildinfo
+backend/livesub/static/
+
+# Compiled binaries & packaging outputs
+audio-helper/bin/
+dist/
+build/
+*.spec
+
+# Runtime data, models, recordings, databases & logs
+data/
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
